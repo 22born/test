@@ -1,2 +1,1 @@
-Problem statement: In a multi-module Android project, rendering-only changes trigger excessive rebuilds because the build pipeline cannot accurately distinguish changes to resource values, resource identities and rendering contracts from changes requiring code regeneration or recompilation.
-Expected outcome: Develop a framework-aware incremental build mechanism that uses Android resource resolution, layout inflation, resource IDs and rendering dependencies to determine which outputs genuinely require regeneration. The resulting APK must render identically to a clean-built APK across configurations and variants, with correctness validated through actual Android framework rendering rather than solely through Gradle's up-to-date or cache verdicts.
+
