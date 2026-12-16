@@ -1,1 +1,2 @@
-
+Problem statement: A rendering-only change in an Android project, such as modifying a dimension in dimens.xml, triggers unnecessary recompilation, code generation and downstream module rebuilds, increasing build and CI times. Overly aggressive caching can also introduce stale rendering resources.
+Expected outcome: Rebuild only the affected rendering resources and update the final APK/AAB while safely reusing unchanged build outputs. Ensure faster incremental and CI builds without compromising rendering correctness across build variants.
